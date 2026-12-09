@@ -14,6 +14,8 @@ Hi, I'm **lihua** ([@Freedom-val](https://github.com/Freedom-val)). I build loca
 
 A local browser editor for interactive film-games — timeline, story graph, playtest, and optional AI. Projects stay on your machine.
 
+在线试用 / Try it: [storycut demo](https://freedom-val.github.io/storycut/)
+
 ```text
 故事结构 → 时间轴剪辑 → 分支试玩 →（可选）AI 辅助出图出视频
 ```
@@ -24,6 +26,10 @@ A local browser editor for interactive film-games — timeline, story graph, pla
   Story-graph linter for interactive branches.
 - [subtitle-lines](https://github.com/Freedom-val/subtitle-lines) — 竖屏字幕小工具：折行、时长告警、重编号  
   SRT cleaner for vertical short video.
+- [story-paths](https://github.com/Freedom-val/story-paths) — 分支路线穷举器：列出从起点到每个结局的全部路线，并标出循环和到不了结局的选项  
+  Enumerates every route from the start to each ending.
+- [branch-player](https://github.com/Freedom-val/branch-player) — 浏览器分支试玩器：载入剧情图，点选项往下走，可回退并查看走过的路线  
+  Static browser playtester for branching story graphs.
 
 ## 偏好 / Notes
 
